@@ -1,0 +1,35 @@
+{
+  "urls": ["http://quotes.toscrape.com/"],
+  "mode": "static",
+  "output_format": "json",
+  "output_file": "quotes_data.json",
+  "schema": {
+    "text": {
+      "selector": ".text::text",
+      "type": "text"
+    },
+    "author": {
+      "selector": ".author::text",
+      "type": "text"
+    },
+    "tags": {
+      "selector": ".tag::text",
+      "type": "list"
+    }
+  },
+  "pagination": {
+    "type": "page_param",
+    "page_param": "page",
+    "item_selector": ".quote"
+  },
+  "rate_limit": 1.5,
+  "max_pages": 10,
+  "respect_robots": true,
+  "user_agent_rotation": true,
+  "retries": 3,
+  "concurrency": 1,
+  "headless": true,
+  "timeout": 30
+}
+
+

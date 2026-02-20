@@ -1,0 +1,36 @@
+# Core Web Scraping Libraries
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+httpx>=0.24.0
+parsel>=1.8.0
+
+# Dynamic Scraping (Playwright)
+playwright>=1.40.0
+
+# Data Processing
+pandas>=2.0.0
+openpyxl>=3.1.0  # For Excel export
+
+# Date Parsing
+python-dateutil>=2.8.0
+pendulum>=2.1.0
+
+# User Agent Rotation
+fake-useragent>=1.4.0
+
+# Progress Bars & Logging
+tqdm>=4.66.0
+rich>=13.7.0
+
+# Configuration Files
+pyyaml>=6.0.0
+
+# Database Exports (Optional)
+psycopg2-binary>=2.9.0  # PostgreSQL
+pymongo>=4.6.0  # MongoDB
+
+# Utilities
+urllib3>=2.0.0
+
+
